@@ -1,0 +1,20 @@
+# --- Compiled Binaries ---
+*.exe
+*.out
+*.app
+
+# --- Build Folders (Visual Studio & VS Code) ---
+bin/
+obj/
+out/
+.vs/
+.vscode/
+x64/
+Debug/
+Release/
+
+# --- Temporary Data ---
+*.log
+*.pdb
+*.ilk
+*.ipch
